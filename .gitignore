@@ -1,0 +1,19 @@
+# Virtual Environment
+venv/
+
+# Python cache
+pycache/
+*.pyc
+
+# Django
+db.sqlite3
+
+# Environment variables
+.env
+
+#VS Code
+.vscode/
+
+#Mac / Windows junk
+.DS_Store
+Thumbs.db
